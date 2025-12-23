@@ -15,7 +15,6 @@ export function QRCodeDisplay({ qrCodeDataUrl, url }: QRCodeDisplayProps) {
           className={styles.image}
         />
       </div>
-      <p className={styles.url}>{url}</p>
     </div>
   );
 }
